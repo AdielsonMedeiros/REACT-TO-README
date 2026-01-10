@@ -255,7 +255,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'github' ? 'bg-white text-black' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <FaGithub className="w-4 h-4" />
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'github' ? 'text-white' : 'text-neutral-400'}`}>GitHub</span>
+                                <span className={`text-xs font-medium ${params.template === 'github' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.github')}</span>
                             </button>
 
                              <button
@@ -269,7 +269,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'stack' ? 'bg-blue-500/20 text-blue-500' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <Layers className="w-4 h-4" />
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'stack' ? 'text-white' : 'text-neutral-400'}`}>Stack</span>
+                                <span className={`text-xs font-medium ${params.template === 'stack' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.stack')}</span>
                             </button>
 
                             <button
@@ -283,7 +283,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'wave' ? 'bg-purple-500/20 text-purple-500' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'wave' ? '' : 'grayscale opacity-50'}`}>🌊</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'wave' ? 'text-white' : 'text-neutral-400'}`}>Wave</span>
+                                <span className={`text-xs font-medium ${params.template === 'wave' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.wave')}</span>
                             </button>
 
                             <button
@@ -297,7 +297,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'social' ? 'bg-cyan-500/20 text-cyan-500' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'social' ? '' : 'grayscale opacity-50'}`}>🔗</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'social' ? 'text-white' : 'text-neutral-400'}`}>Social</span>
+                                <span className={`text-xs font-medium ${params.template === 'social' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.social')}</span>
                             </button>
 
                             <button
@@ -311,7 +311,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'spotify' ? 'bg-green-500/20 text-green-500' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <FaSpotify className="w-4 h-4" />
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'spotify' ? 'text-white' : 'text-neutral-400'}`}>Spotify</span>
+                                <span className={`text-xs font-medium ${params.template === 'spotify' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.spotify')}</span>
                             </button>
 
                             <button
@@ -325,7 +325,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'quote' ? 'bg-blue-400/20 text-blue-400' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'quote' ? '' : 'grayscale opacity-50'}`}>💬</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'quote' ? 'text-white' : 'text-neutral-400'}`}>Quote</span>
+                                <span className={`text-xs font-medium ${params.template === 'quote' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.quote')}</span>
                             </button>
 
                             <button
@@ -339,7 +339,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'project' ? 'bg-yellow-500/20 text-yellow-500' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'project' ? '' : 'grayscale opacity-50'}`}>🏆</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'project' ? 'text-white' : 'text-neutral-400'}`}>Project</span>
+                                <span className={`text-xs font-medium ${params.template === 'project' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.project')}</span>
                             </button>
 
                             <button
@@ -353,7 +353,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'typing' ? 'bg-emerald-500/20 text-emerald-500' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'typing' ? '' : 'grayscale opacity-50'}`}>⌨️</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'typing' ? 'text-white' : 'text-neutral-400'}`}>Typing</span>
+                                <span className={`text-xs font-medium ${params.template === 'typing' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.typing')}</span>
                             </button>
 
                             <button
@@ -367,7 +367,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'joke' ? 'bg-orange-500/20 text-orange-500' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'joke' ? '' : 'grayscale opacity-50'}`}>😂</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'joke' ? 'text-white' : 'text-neutral-400'}`}>Joke</span>
+                                <span className={`text-xs font-medium ${params.template === 'joke' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.joke')}</span>
                             </button>
 
                             <button
@@ -381,7 +381,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'hacking' ? 'bg-green-500/20 text-green-500' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'hacking' ? '' : 'grayscale opacity-50'}`}>👨‍💻</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'hacking' ? 'text-white' : 'text-neutral-400'}`}>Hacking</span>
+                                <span className={`text-xs font-medium ${params.template === 'hacking' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.hacking')}</span>
                             </button>
 
                             <button
@@ -395,7 +395,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'weather' ? 'bg-blue-400/20 text-blue-400' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'weather' ? '' : 'grayscale opacity-50'}`}>⛅</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'weather' ? 'text-white' : 'text-neutral-400'}`}>Weather</span>
+                                <span className={`text-xs font-medium ${params.template === 'weather' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.weather')}</span>
                             </button>
 
                             <button
@@ -409,7 +409,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'music' ? 'bg-purple-500/20 text-purple-500' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'music' ? '' : 'grayscale opacity-50'}`}>🎵</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'music' ? 'text-white' : 'text-neutral-400'}`}>Music</span>
+                                <span className={`text-xs font-medium ${params.template === 'music' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.music')}</span>
                             </button>
 
                             <button
@@ -423,7 +423,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'activity' ? 'bg-emerald-600/20 text-emerald-600' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'activity' ? '' : 'grayscale opacity-50'}`}>🧊</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'activity' ? 'text-white' : 'text-neutral-400'}`}>3D Graph</span>
+                                <span className={`text-xs font-medium ${params.template === 'activity' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.activity')}</span>
                             </button>
 
                             <button
@@ -437,7 +437,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'snake' ? 'bg-lime-400/20 text-lime-400' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'snake' ? '' : 'grayscale opacity-50'}`}>🐍</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'snake' ? 'text-white' : 'text-neutral-400'}`}>Snake</span>
+                                <span className={`text-xs font-medium ${params.template === 'snake' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.snake')}</span>
                             </button>
 
                             <button
@@ -451,7 +451,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'visitors' ? 'bg-lime-500/20 text-lime-500' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'visitors' ? '' : 'grayscale opacity-50'}`}>👁️</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'visitors' ? 'text-white' : 'text-neutral-400'}`}>Views</span>
+                                <span className={`text-xs font-medium ${params.template === 'visitors' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.visitors')}</span>
                             </button>
 
                             <button
@@ -465,7 +465,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'leetcode' ? 'bg-yellow-500/20 text-yellow-500' : 'bg-neutral-800 text-neutral-400'}`}>
                                 <span className={`text-lg ${params.template === 'leetcode' ? '' : 'grayscale opacity-50'}`}>🏅</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'leetcode' ? 'text-white' : 'text-neutral-400'}`}>LeetCode</span>
+                                <span className={`text-xs font-medium ${params.template === 'leetcode' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.leetcode')}</span>
                             </button>
 
                             <button
@@ -479,7 +479,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'wakatime' ? 'bg-blue-600/20 text-blue-600' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'wakatime' ? '' : 'grayscale opacity-50'}`}>⌚</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'wakatime' ? 'text-white' : 'text-neutral-400'}`}>WakaTime</span>
+                                <span className={`text-xs font-medium ${params.template === 'wakatime' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.wakatime')}</span>
                             </button>
 
 
@@ -495,7 +495,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'goodreads' ? 'bg-amber-700/20 text-amber-700' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'goodreads' ? '' : 'grayscale opacity-50'}`}>📚</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'goodreads' ? 'text-white' : 'text-neutral-400'}`}>Goodreads</span>
+                                <span className={`text-xs font-medium ${params.template === 'goodreads' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.goodreads')}</span>
                             </button>
 
                             <button
@@ -509,7 +509,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'snippet' ? 'bg-pink-500/20 text-pink-500' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'snippet' ? '' : 'grayscale opacity-50'}`}>📝</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'snippet' ? 'text-white' : 'text-neutral-400'}`}>Snippet</span>
+                                <span className={`text-xs font-medium ${params.template === 'snippet' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.snippet')}</span>
                             </button>
 
                             <button
@@ -523,7 +523,7 @@ export default function Home() {
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center ${params.template === 'languages' ? 'bg-indigo-500/20 text-indigo-500' : 'bg-neutral-800 text-neutral-400'}`}>
                                     <span className={`text-lg ${params.template === 'languages' ? '' : 'grayscale opacity-50'}`}>📊</span>
                                 </div>
-                                <span className={`text-xs font-medium ${params.template === 'languages' ? 'text-white' : 'text-neutral-400'}`}>Langs</span>
+                                <span className={`text-xs font-medium ${params.template === 'languages' ? 'text-white' : 'text-neutral-400'}`}>{t('templates.names.languages')}</span>
                             </button>
 
                         </div>
@@ -678,12 +678,12 @@ export default function Home() {
                                     onChange={handleChange}
                                     className="w-full bg-neutral-800 border border-neutral-700 rounded-lg px-4 py-2 focus:ring-2 focus:ring-purple-500 outline-none transition-all"
                                 >
-                                    <option value="blue">Blue → Purple</option>
-                                    <option value="purple">Purple → Indigo</option>
-                                    <option value="green">Green</option>
-                                    <option value="orange">Orange → Red</option>
-                                    <option value="pink">Pink → Purple</option>
-                                    <option value="cyan">Cyan → Blue</option>
+                                    <option value="blue">{t('colors.gradients.blue')}</option>
+                                    <option value="purple">{t('colors.gradients.purple')}</option>
+                                    <option value="green">{t('colors.gradients.green')}</option>
+                                    <option value="orange">{t('colors.gradients.orange')}</option>
+                                    <option value="pink">{t('colors.gradients.pink')}</option>
+                                    <option value="cyan">{t('colors.gradients.cyan')}</option>
                                 </select>
                             </div>
                         </div>

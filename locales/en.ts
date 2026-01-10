@@ -7,7 +7,15 @@ export const en = {
     pink: "Pink",
     red: "Red",
     cyan: "Cyan",
-    yellow: "Yellow"
+    yellow: "Yellow",
+    gradients: {
+        blue: "Blue → Purple",
+        purple: "Purple → Indigo",
+        green: "Green",
+        orange: "Orange → Red",
+        pink: "Pink → Purple",
+        cyan: "Cyan → Blue"
+    }
   },
   common: {
     loading: "Generating...",
@@ -137,6 +145,28 @@ export const en = {
     wave: {
         text: "Main Text",
         subtitle: "Subtitle"
+    },
+    names: {
+        github: "GitHub",
+        stack: "Stack",
+        wave: "Wave",
+        social: "Social",
+        spotify: "Spotify",
+        quote: "Quote",
+        project: "Project",
+        typing: "Typing",
+        joke: "Joke",
+        hacking: "Hacking",
+        weather: "Weather",
+        music: "Music",
+        activity: "3D Graph",
+        snake: "Snake",
+        visitors: "Views",
+        leetcode: "LeetCode",
+        wakatime: "WakaTime",
+        goodreads: "Goodreads",
+        snippet: "Snippet",
+        languages: "Langs"
     }
   },
   help: {

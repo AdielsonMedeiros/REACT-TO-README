@@ -9,7 +9,15 @@ export const pt: Translations = {
     pink: "Rosa",
     red: "Vermelho",
     cyan: "Ciano",
-    yellow: "Amarelo"
+    yellow: "Amarelo",
+    gradients: {
+        blue: "Azul → Roxo",
+        purple: "Roxo → Indigo",
+        green: "Verde",
+        orange: "Laranja → Vermelho",
+        pink: "Rosa → Roxo",
+        cyan: "Ciano → Azul"
+    }
   },
   common: {
     loading: "Gerando...",
@@ -138,6 +146,28 @@ export const pt: Translations = {
     wave: {
         text: "Texto Principal",
         subtitle: "Subtítulo"
+    },
+    names: {
+        github: "GitHub",
+        stack: "Stack",
+        wave: "Onda",
+        social: "Social",
+        spotify: "Spotify",
+        quote: "Citação",
+        project: "Projeto",
+        typing: "Digitação",
+        joke: "Piada",
+        hacking: "Hacking",
+        weather: "Clima",
+        music: "Música",
+        activity: "Gráfico 3D",
+        snake: "Snake",
+        visitors: "Visitas",
+        leetcode: "LeetCode",
+        wakatime: "WakaTime",
+        goodreads: "Goodreads",
+        snippet: "Snippet",
+        languages: "Linguagens"
     }
   },
   help: {
